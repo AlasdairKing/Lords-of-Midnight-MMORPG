@@ -38,12 +38,13 @@ https://alasdairking.github.io/Lords-of-Midnight-MMORPG/
 
 ## GitHub Pages setup
 
-Pushes to `main` deploy automatically via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
+Pushes to `main` build the app and publish the `dist` folder to the `gh-pages` branch via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
 
 **One-time repo settings (required):**
 
-1. Open **Settings → Pages** in the GitHub repository.
-2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
-3. Merge the deploy workflow to `main` (or push these changes directly). The first successful workflow run publishes the site.
+1. Open **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions**.
+2. Open **Settings → Pages** and set **Build and deployment → Source** to **Deploy from a branch**.
+3. Choose branch **`gh-pages`**, folder **`/ (root)`**, then save.
+4. Merge this fix to `main` (or push directly). The workflow publishes built files to `gh-pages`; Pages serves them at the URL above.
 
-To deploy manually without waiting for a push, run the **Deploy to GitHub Pages** workflow from the **Actions** tab.
+To redeploy without a code change, run **Deploy to GitHub Pages** from the **Actions** tab.
