@@ -12,4 +12,20 @@ HTML/JavaScript/React application.
 
 simply create a user interface that allows you to look around the landscape. 
 
-start with a pre-generated map based on the original map: start at a tower. 
+start with a pre-generated map based on the original map: start at a tower.
+
+## Running locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open the URL shown in the terminal (default `http://localhost:5173`).
+
+### Controls
+
+- Arrow keys or on-screen buttons: turn left/right, move forward/back
+- Click/tap the landscape canvas: top to move forward, bottom to move back, sides to turn
+
+You begin at the Tower of the Moon in the Forest of Shadows, looking southeast across the Icemark.
