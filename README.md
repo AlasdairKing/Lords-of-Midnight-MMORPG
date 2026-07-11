@@ -29,3 +29,21 @@ Open the URL shown in the terminal (default `http://localhost:5173`).
 - Click/tap the landscape canvas: top to move forward, bottom to move back, sides to turn
 
 You begin at the Tower of the Moon in the Forest of Shadows, looking southeast across the Icemark.
+
+## Live demo
+
+After GitHub Pages is enabled (see below), the app is published at:
+
+https://alasdairking.github.io/Lords-of-Midnight-MMORPG/
+
+## GitHub Pages setup
+
+Pushes to `main` deploy automatically via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
+
+**One-time repo settings (required):**
+
+1. Open **Settings → Pages** in the GitHub repository.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Merge the deploy workflow to `main` (or push these changes directly). The first successful workflow run publishes the site.
+
+To deploy manually without waiting for a push, run the **Deploy to GitHub Pages** workflow from the **Actions** tab.
